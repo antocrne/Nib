@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 256" width="344" height="256" role="img"><title>Nib — mot-symbole</title>
+  <path fill="#000000" fill-rule="evenodd" d="M16 208V152A56 56 0 0 1 128 152V208H88V152A16 16 0 0 0 56 152V208Z"/>
+  <path fill="#000000" fill-rule="evenodd" d="M152 96H192V208H152Z"/>
+  <path fill="#000000" fill-rule="evenodd" d="M152 48H192V80H152Z"/>
+  <path fill="#000000" fill-rule="evenodd" d="M216 48H256V208H216Z"/>
+  <path fill="#000000" fill-rule="evenodd" d="M216 152A56 56 0 0 1 328 152A56 56 0 0 1 216 152ZM256 152A16 16 0 0 0 288 152A16 16 0 0 0 256 152Z"/>
+  <path fill="#000000" fill-rule="evenodd" d="M256 180H272V208H256Z"/>
+</svg>

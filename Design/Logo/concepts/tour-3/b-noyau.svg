@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img"><title>Nib — Noyau</title>
+  <path fill="#000000" fill-rule="evenodd" d="M56 24H136A32 32 0 0 1 168 56V72H120A48 48 0 0 0 72 120V168H56A32 32 0 0 1 24 136V56A32 32 0 0 1 56 24Z"/>
+  <path fill="#000000" fill-rule="evenodd" d="M200 232H120A32 32 0 0 1 88 200V184H136A48 48 0 0 0 184 136V88H200A32 32 0 0 1 232 120V200A32 32 0 0 1 200 232Z"/>
+  <path fill="#000000" fill-rule="evenodd" d="M120 88H168V136A32 32 0 0 1 136 168H88V120A32 32 0 0 1 120 88Z"/>
+</svg>

@@ -1,0 +1,84 @@
+/* NibCore — Français */
+
+/* Problèmes : titres */
+"Not enough space on the destination" = "Espace insuffisant sur la destination";
+"The destination volume is read-only" = "Le volume de destination est en lecture seule";
+"You don't have permission to write to the destination" = "Vous n'avez pas l'autorisation d'écrire dans la destination";
+"The destination cannot be found" = "La destination est introuvable";
+"A source cannot be found" = "Une source est introuvable";
+"The destination is inside the source" = "La destination se trouve à l'intérieur de la source";
+"File too large for the destination file system (4 GB limit)" = "Fichier trop volumineux pour le système de fichiers de destination (limite de 4 Go)";
+"Name contains characters not allowed on the destination" = "Le nom contient des caractères interdits sur la destination";
+"Name reserved on Windows" = "Nom réservé sous Windows";
+"Name ends with a space or a dot" = "Le nom se termine par une espace ou un point";
+"Name too long for the destination" = "Nom trop long pour la destination";
+"Path too long for the destination" = "Chemin trop long pour la destination";
+"Cannot be read" = "Illisible";
+"Access denied" = "Accès refusé";
+"Locked file" = "Fichier verrouillé";
+"Destination file is locked" = "Le fichier de destination est verrouillé";
+"File in use by another application" = "Fichier utilisé par une autre application";
+"iCloud file not downloaded" = "Fichier iCloud non téléchargé";
+"Two items would have the same name in the destination" = "Deux éléments auraient le même nom dans la destination";
+"A file and a folder have the same name" = "Un fichier et un dossier portent le même nom";
+"Unsupported file type" = "Type de fichier non pris en charge";
+"Parent folder cannot be copied" = "Le dossier parent ne peut pas être copié";
+
+/* Problèmes : suggestions */
+"Free up space on the destination, choose another destination, or exclude some items." = "Libérez de l'espace sur la destination, choisissez une autre destination ou excluez certains éléments.";
+"This volume cannot be written to. NTFS volumes, for example, are read-only on macOS. Check that the disk is not locked, or choose another destination." = "Impossible d'écrire sur ce volume. Les volumes NTFS, par exemple, sont en lecture seule sur macOS. Vérifiez que le disque n'est pas verrouillé, ou choisissez une autre destination.";
+"Check the permissions in Finder (Get Info). For protected folders, grant Full Disk Access to Nib in System Settings › Privacy & Security." = "Vérifiez les autorisations dans Finder (Lire les informations). Pour les dossiers protégés, accordez l'accès complet au disque à Nib dans Réglages Système › Confidentialité et sécurité.";
+"Reconnect the volume or choose the location again." = "Rebranchez le volume ou choisissez à nouveau l'emplacement.";
+"Choose a destination outside of the copied folder." = "Choisissez une destination en dehors du dossier copié.";
+"FAT32 cannot store files over 4 GB. Reformat the volume as exFAT or APFS." = "FAT32 ne peut pas stocker de fichiers de plus de 4 Go. Reformatez le volume en exFAT ou APFS.";
+"Rename to “%@” (can be applied automatically)." = "Renommer en « %@ » (peut être appliqué automatiquement).";
+"Rename the item before copying." = "Renommez l'élément avant la copie.";
+"Shorten the folder names or copy to a less deeply nested location." = "Raccourcissez les noms de dossiers ou copiez vers un emplacement moins profond.";
+"Check that the file is not damaged and that you can open it." = "Vérifiez que le fichier n'est pas endommagé et que vous pouvez l'ouvrir.";
+"The copy will also be locked, as in Finder." = "La copie sera elle aussi verrouillée, comme dans Finder.";
+"Unlock the destination file in Finder (Get Info) to replace it." = "Déverrouillez le fichier de destination dans Finder (Lire les informations) pour le remplacer.";
+"Close the application using the file. Nib will retry automatically." = "Fermez l'application qui utilise le fichier. Nib réessaiera automatiquement.";
+"Download the item in Finder (right-click › Download Now), then analyze again. Nib never downloads without your consent." = "Téléchargez l'élément dans Finder (clic droit › Télécharger maintenant), puis relancez l'analyse. Nib ne télécharge jamais rien sans votre accord.";
+"Rename one of the items (the destination may not distinguish upper and lower case), or copy the folders themselves rather than their contents." = "Renommez l'un des éléments (la destination peut ne pas distinguer les majuscules des minuscules), ou copiez les dossiers eux-mêmes plutôt que leur contenu.";
+"Rename or move the item in the destination." = "Renommez ou déplacez l'élément dans la destination.";
+"Sockets, pipes and devices are skipped." = "Les sockets, tubes et périphériques sont ignorés.";
+"Fix the problem on the parent folder first." = "Corrigez d'abord le problème sur le dossier parent.";
+"%@ needed, %@ available" = "%@ nécessaires, %@ disponibles";
+
+/* Erreurs de copie */
+"The source file changed while it was being copied." = "Le fichier source a été modifié pendant sa copie.";
+"The file is stored in iCloud and is not downloaded on this Mac." = "Le fichier est stocké dans iCloud et n'est pas téléchargé sur ce Mac.";
+"A file with the same name appeared in the destination after the analysis. It was left untouched." = "Un fichier du même nom est apparu dans la destination après l'analyse. Il n'a pas été modifié.";
+"The destination file is locked and cannot be replaced." = "Le fichier de destination est verrouillé et ne peut pas être remplacé.";
+"The file is in use by another application." = "Le fichier est utilisé par une autre application.";
+"This file type (socket, device, pipe) cannot be copied." = "Ce type de fichier (socket, périphérique, tube) ne peut pas être copié.";
+"The copy does not match the source (different checksum)." = "La copie ne correspond pas à la source (somme de contrôle différente).";
+"The lock could not be reapplied on the destination." = "Le verrou n'a pas pu être remis sur la copie.";
+"Extended attributes (tags, Finder info) could not be preserved." = "Les attributs étendus (tags, informations Finder) n'ont pas pu être conservés.";
+"Permissions could not be preserved." = "Les autorisations n'ont pas pu être conservées.";
+"The modification date could not be preserved." = "La date de modification n'a pas pu être conservée.";
+
+/* Analyse */
+"Choose at least one item to copy." = "Choisissez au moins un élément à copier.";
+"The source “%@” cannot be found." = "La source « %@ » est introuvable.";
+"The destination “%@” cannot be found or is not a folder." = "La destination « %@ » est introuvable ou n'est pas un dossier.";
+
+/* Tâches */
+"%@ items" = "%@ éléments";
+"Waiting for the volume to be reconnected…" = "En attente du rebranchement du volume…";
+"The destination is full. Free up space, then resume." = "La destination est pleine. Libérez de l'espace, puis reprenez.";
+"The checksum manifest could not be written: %@" = "Le manifeste de sommes de contrôle n'a pas pu être écrit : %@";
+"Interrupted. Click Resume to continue where it stopped." = "Interrompue. Cliquez sur Reprendre pour continuer là où elle s'est arrêtée.";
+
+/* Ajouts */
+"Items excluded from the copy" = "Éléments exclus de la copie";
+"System and temporary files (.DS_Store, ._*, ~$*, *.swp…) are not copied." = "Les fichiers système et temporaires (.DS_Store, ._*, ~$*, *.swp…) ne sont pas copiés.";
+"%@ items, including: %@" = "%@ éléments, dont : %@";
+"The destination folder cannot be found. Put it back, or cancel the copy." = "Le dossier de destination est introuvable. Remettez-le en place, ou annulez la copie.";
+"%@ “%@”: %@ (errno %@)" = "%@ « %@ » : %@ (errno %@)";
+
+/* Récupération */
+"Reading the disk requires an administrator's authorization." = "La lecture du disque demande l'autorisation d'un administrateur.";
+"Choose a destination on another disk: writing to the disk being analyzed would overwrite the files you are trying to recover." = "Choisissez une destination sur un autre disque : écrire sur le disque analysé écraserait les fichiers que vous cherchez à récupérer.";
+"The destination is full. The files found so far have been kept." = "La destination est pleine. Les fichiers déjà retrouvés ont été conservés.";
+"Files Without Names" = "Fichiers sans nom";

@@ -1,0 +1,13 @@
+# Générés par XcodeGen (`xcodegen generate`)
+Nib.xcodeproj/
+Nib/Info.plist
+NibFinderExtension/Info.plist
+
+# Build
+build/
+DerivedData/
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+.DS_Store

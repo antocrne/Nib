@@ -1,0 +1,2884 @@
+{
+  "sourceLanguage": "fr",
+  "strings": {
+    "%@ : ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: "
+          }
+        }
+      }
+    },
+    "%@ : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ : %2$@"
+          }
+        }
+      }
+    },
+    "%@ fichiers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ files"
+          }
+        }
+      }
+    },
+    "%@ fichiers déjà copiés et complets restent sur %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ files already copied in full remain on %2$@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ fichiers déjà copiés et complets restent sur %2$@."
+          }
+        }
+      }
+    },
+    "%@ fichiers déjà présents et identiques seront ignorés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ files already present and identical will be skipped"
+          }
+        }
+      }
+    },
+    "%@ fichiers existent déjà avec un contenu différent": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ files already exist with different content"
+          }
+        }
+      }
+    },
+    "%@ fichiers ne pourront pas être copiés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ files can’t be copied"
+          }
+        }
+      }
+    },
+    "%@ libres": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ free"
+          }
+        }
+      }
+    },
+    "%@ non copiés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ not copied"
+          }
+        }
+      }
+    },
+    "%@ renommés pour être acceptés par le disque": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ renamed so the disk accepts them"
+          }
+        }
+      }
+    },
+    "%@ · %@ seront copiés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@ will be copied"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ · %2$@ seront copiés"
+          }
+        }
+      }
+    },
+    "%@ éjecté": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ejected"
+          }
+        }
+      }
+    },
+    "%lld copies": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld copies"
+          }
+        }
+      }
+    },
+    "%lld destinations": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld destinations"
+          }
+        }
+      }
+    },
+    "%lld erreurs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld errors"
+          }
+        }
+      }
+    },
+    "%lld fichier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld file"
+          }
+        }
+      }
+    },
+    "%lld h": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld h"
+          }
+        }
+      }
+    },
+    "%lld h %lld min": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld h %lld min"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld h %2$lld min"
+          }
+        }
+      }
+    },
+    "%lld min": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld min"
+          }
+        }
+      }
+    },
+    "%lld min %@ s": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld min %@ s"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld min %2$@ s"
+          }
+        }
+      }
+    },
+    "%lld s": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld s"
+          }
+        }
+      }
+    },
+    "%lld éléments": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld items"
+          }
+        }
+      }
+    },
+    "+ ou ⌘-clic : copier aussi vers un autre disque": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+ or ⌘-click: also copy to another disk"
+          }
+        }
+      }
+    },
+    "1 copie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 copy"
+          }
+        }
+      }
+    },
+    "1 fichier déjà copié et complet reste sur %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 file already copied in full remains on %@."
+          }
+        }
+      }
+    },
+    "1 fichier déjà présent et identique sera ignoré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 file already present and identical will be skipped"
+          }
+        }
+      }
+    },
+    "1 fichier existe déjà avec un contenu différent": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 file already exists with different content"
+          }
+        }
+      }
+    },
+    "1 fichier ne pourra pas être copié": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 file can’t be copied"
+          }
+        }
+      }
+    },
+    "Activer dans Réglages Système": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn On in System Settings"
+          }
+        }
+      }
+    },
+    "Activer « Copier avec Nib » dans le Finder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on “Copy with Nib” in Finder"
+          }
+        }
+      }
+    },
+    "Activé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On"
+          }
+        }
+      }
+    },
+    "Afficher": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show"
+          }
+        }
+      }
+    },
+    "Afficher dans le Finder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Finder"
+          }
+        }
+      }
+    },
+    "Afficher le manifeste de contrôle : l’empreinte de chaque fichier, pour revérifier la copie plus tard": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the checksum manifest: the fingerprint of every file, to check the copy again later"
+          }
+        }
+      }
+    },
+    "Ajoute Copier et Coller avec Nib au clic droit du Finder.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adds Copy with Nib and Paste with Nib to the Finder’s right-click menu."
+          }
+        }
+      }
+    },
+    "Ajouter aux favoris": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add to Favorites"
+          }
+        }
+      }
+    },
+    "Analyse en cours…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyzing…"
+          }
+        }
+      }
+    },
+    "Analyser de nouveau": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyze Again"
+          }
+        }
+      }
+    },
+    "Analyse… %@ éléments parcourus": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyzing… %@ items scanned"
+          }
+        }
+      }
+    },
+    "Analyse… rien n’est écrit.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyzing… nothing is written."
+          }
+        }
+      }
+    },
+    "Annuler": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "Annuler la copie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Copy"
+          }
+        }
+      }
+    },
+    "Annuler la copie ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel the copy?"
+          }
+        }
+      }
+    },
+    "Annuler « %@ » ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel “%@”?"
+          }
+        }
+      }
+    },
+    "Annulée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelled"
+          }
+        }
+      }
+    },
+    "Annulée · %@ déjà copiés conservés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelled · %@ already copied, kept"
+          }
+        }
+      }
+    },
+    "Apparence": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appearance"
+          }
+        }
+      }
+    },
+    "Aucun": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        }
+      }
+    },
+    "Aucun de ces fichiers n’est déjà sur ce disque": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None of these files are on this disk yet"
+          }
+        }
+      }
+    },
+    "Aucun disque externe branché.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No external disk connected."
+          }
+        }
+      }
+    },
+    "Aucun fichier ne peut être copié": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No files can be copied"
+          }
+        }
+      }
+    },
+    "Aucun préréglage. Après avoir choisi une ou plusieurs destinations, « Enregistrer comme préréglage… » les garde, avec leurs options.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No presets. After choosing one or more destinations, “Save as Preset…” keeps them, with their options."
+          }
+        }
+      }
+    },
+    "Aucun résultat.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No results."
+          }
+        }
+      }
+    },
+    "Aucune copie en cours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No copies in progress"
+          }
+        }
+      }
+    },
+    "Aucune copie pour l’instant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No copies yet"
+          }
+        }
+      }
+    },
+    "Automatique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic"
+          }
+        }
+      }
+    },
+    "Automatique suit le réglage de macOS.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic follows the macOS setting."
+          }
+        }
+      }
+    },
+    "Autre dossier…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other Folder…"
+          }
+        }
+      }
+    },
+    "Bienvenue dans Nib": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Nib"
+          }
+        }
+      }
+    },
+    "Calcul du temps restant…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estimating time remaining…"
+          }
+        }
+      }
+    },
+    "Chaque copie terminée et son bilan sont gardés ici.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every finished copy and its report are kept here."
+          }
+        }
+      }
+    },
+    "Chaque fichier a été relu sur %@ et comparé à l’original.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every file was read back from %@ and compared with the original."
+          }
+        }
+      }
+    },
+    "Chaque fichier a été relu sur chaque destination et comparé à l’original.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every file was read back from each destination and compared with the original."
+          }
+        }
+      }
+    },
+    "Choisir": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose"
+          }
+        }
+      }
+    },
+    "Choisir les fichiers ou dossiers à copier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose the files or folders to copy"
+          }
+        }
+      }
+    },
+    "Choisir maintenant la destination.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Now choose the destination."
+          }
+        }
+      }
+    },
+    "Choisir maintenant quoi copier.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Now choose what to copy."
+          }
+        }
+      }
+    },
+    "Choisir quoi copier, puis où.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose what to copy, then where."
+          }
+        }
+      }
+    },
+    "Choisir une autre destination ou corriger le problème.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose another destination or fix the problem."
+          }
+        }
+      }
+    },
+    "Choisir une copie dans la liste.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a copy from the list."
+          }
+        }
+      }
+    },
+    "Clair": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light"
+          }
+        }
+      }
+    },
+    "Clic droit sur des fichiers, « Copier avec Nib », puis clic droit sur le dossier de destination, « Coller avec Nib ». Si rien ne demande de décision, la copie démarre seule et se suit dans la barre des menus.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right-click files and choose “Copy with Nib”, then right-click the destination folder and choose “Paste with Nib”. If nothing needs a decision, the copy starts on its own and can be followed in the menu bar."
+          }
+        }
+      }
+    },
+    "Cocher « Nib » dans les extensions du Finder.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select “Nib” in the Finder extensions."
+          }
+        }
+      }
+    },
+    "Commencer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Started"
+          }
+        }
+      }
+    },
+    "Comparaison avec %@…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparing with %@…"
+          }
+        }
+      }
+    },
+    "Comparaison du contenu · %@ fichiers sur %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparing contents · %1$@ of %2$@ files"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Comparaison du contenu · %1$@ fichiers sur %2$@"
+          }
+        }
+      }
+    },
+    "Conflits ignorés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conflicts skipped"
+          }
+        }
+      }
+    },
+    "Continuer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        }
+      }
+    },
+    "Continuer la copie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Copying"
+          }
+        }
+      }
+    },
+    "Copie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy"
+          }
+        }
+      }
+    },
+    "Copie annulée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Cancelled"
+          }
+        }
+      }
+    },
+    "Copie annulée pour une partie des destinations": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy cancelled for some destinations"
+          }
+        }
+      }
+    },
+    "Copie annulée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy cancelled."
+          }
+        }
+      }
+    },
+    "Copie en cours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copying"
+          }
+        }
+      }
+    },
+    "Copie terminée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Finished"
+          }
+        }
+      }
+    },
+    "Copie terminée et vérifiée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied and Verified"
+          }
+        }
+      }
+    },
+    "Copie terminée et vérifiée : %@ (%@).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied and verified: %1$@ (%2$@)."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Copie terminée et vérifiée : %1$@ (%2$@)."
+          }
+        }
+      }
+    },
+    "Copie terminée et vérifiée sur %lld destinations": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied and verified to %lld destinations"
+          }
+        }
+      }
+    },
+    "Copie terminée, %@ fichiers non copiés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy finished, %@ files not copied"
+          }
+        }
+      }
+    },
+    "Copie terminée, %@ fichiers non copiés.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy finished, %@ files not copied."
+          }
+        }
+      }
+    },
+    "Copie terminée, 1 fichier non copié": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy finished, 1 file not copied"
+          }
+        }
+      }
+    },
+    "Copie terminée, 1 fichier non copié.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy finished, 1 file not copied."
+          }
+        }
+      }
+    },
+    "Copie vers %lld destinations, l’une après l’autre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copying to %lld destinations, one after the other"
+          }
+        }
+      }
+    },
+    "Copie · %@ sur %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copying · %1$@ of %2$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Copie · %1$@ sur %2$@"
+          }
+        }
+      }
+    },
+    "Copier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy"
+          }
+        }
+      }
+    },
+    "Copier aussi vers cette destination": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Also copy to this destination"
+          }
+        }
+      }
+    },
+    "Copier aussi vers…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Also Copy To…"
+          }
+        }
+      }
+    },
+    "Copier depuis le Finder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy from Finder"
+          }
+        }
+      }
+    },
+    "Copier et Coller avec Nib sont activés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy with Nib and Paste with Nib are on"
+          }
+        }
+      }
+    },
+    "Copier et Coller avec Nib sont désactivés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy with Nib and Paste with Nib are off"
+          }
+        }
+      }
+    },
+    "Copier ici": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Here"
+          }
+        }
+      }
+    },
+    "Copier sous un autre nom": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy with another name"
+          }
+        }
+      }
+    },
+    "Copier sous « %@ »": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy as “%@”"
+          }
+        }
+      }
+    },
+    "Copiés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        }
+      }
+    },
+    "Copiés et vérifiés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied and verified"
+          }
+        }
+      }
+    },
+    "Dans le Finder : clic droit sur des fichiers, Copier avec Nib, puis clic droit sur la destination, Coller avec Nib.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Finder: right-click files, Copy with Nib, then right-click the destination, Paste with Nib."
+          }
+        }
+      }
+    },
+    "Dans le Finder : clic droit sur des fichiers, Copier avec Nib, puis clic droit sur le dossier de destination, Coller avec Nib. Si rien ne demande de décision, la copie démarre seule et apparaît dans la barre des menus.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Finder: right-click files, Copy with Nib, then right-click the destination folder, Paste with Nib. If nothing needs a decision, the copy starts on its own and appears in the menu bar."
+          }
+        }
+      }
+    },
+    "Destinations": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Destinations"
+          }
+        }
+      }
+    },
+    "Disque entier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whole disk"
+          }
+        }
+      }
+    },
+    "Disque externe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "External disk"
+          }
+        }
+      }
+    },
+    "Disques éjectés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disks Ejected"
+          }
+        }
+      }
+    },
+    "Dont remplacés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Of which replaced"
+          }
+        }
+      }
+    },
+    "Dossier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folder"
+          }
+        }
+      }
+    },
+    "Dossier sur %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folder on %@"
+          }
+        }
+      }
+    },
+    "Durée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duration"
+          }
+        }
+      }
+    },
+    "Débit moyen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Average speed"
+          }
+        }
+      }
+    },
+    "Décider": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decide"
+          }
+        }
+      }
+    },
+    "Déjà présents, ignorés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Already present, skipped"
+          }
+        }
+      }
+    },
+    "Déposer des fichiers ou des dossiers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drop files or folders"
+          }
+        }
+      }
+    },
+    "Déposer un manifeste de contrôle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a checksum manifest"
+          }
+        }
+      }
+    },
+    "Déposer un manifeste de contrôle avec chaque copie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a checksum manifest to every copy"
+          }
+        }
+      }
+    },
+    "Empreinte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checksum"
+          }
+        }
+      }
+    },
+    "En attente": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting"
+          }
+        }
+      }
+    },
+    "En attente du disque": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for the disk"
+          }
+        }
+      }
+    },
+    "En attente d’une autre copie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for another copy"
+          }
+        }
+      }
+    },
+    "En pause": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paused"
+          }
+        }
+      }
+    },
+    "Enregistrer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save"
+          }
+        }
+      }
+    },
+    "Enregistrer comme préréglage…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save as Preset…"
+          }
+        }
+      }
+    },
+    "Envoyer les mêmes fichiers vers un autre disque": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send the same files to another disk"
+          }
+        }
+      }
+    },
+    "Fermer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "Fichier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File"
+          }
+        }
+      }
+    },
+    "Fichiers et dossiers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files and folders"
+          }
+        }
+      }
+    },
+    "Finder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder"
+          }
+        }
+      }
+    },
+    "Garder les deux": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Both"
+          }
+        }
+      }
+    },
+    "Garder les versions déjà sur %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep the versions already on %@"
+          }
+        }
+      }
+    },
+    "Général": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "General"
+          }
+        }
+      }
+    },
+    "Historique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History"
+          }
+        }
+      }
+    },
+    "Historique (⌘Y)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History (⌘Y)"
+          }
+        }
+      }
+    },
+    "Ignorer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        }
+      }
+    },
+    "Ignorés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skipped"
+          }
+        }
+      }
+    },
+    "Ignorés (déjà présents ou conflits)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skipped (already present or conflicts)"
+          }
+        }
+      }
+    },
+    "Il restera %@ libres sur %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ will remain free on %2$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Il restera %1$@ libres sur %2$@"
+          }
+        }
+      }
+    },
+    "Irréversible : les versions déjà sur %@ seront écrasées.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot be undone: the versions already on %@ will be overwritten."
+          }
+        }
+      }
+    },
+    "La copie a échoué": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Copy Failed"
+          }
+        }
+      }
+    },
+    "La copie a échoué.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The copy failed."
+          }
+        }
+      }
+    },
+    "La copie continue dans la barre des menus si la fenêtre est fermée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The copy continues in the menu bar if the window is closed."
+          }
+        }
+      }
+    },
+    "La copie est différente de l’original.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The copy differs from the original."
+          }
+        }
+      }
+    },
+    "La fenêtre affichera la décision pour « %@ ».": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The window will show the decision for “%@”."
+          }
+        }
+      }
+    },
+    "La source n’est plus branchée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The source is no longer connected"
+          }
+        }
+      }
+    },
+    "La source n’est plus branchée : rebrancher la carte ou le disque pour en faire une autre copie.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The source is no longer connected: reconnect the card or disk to make another copy."
+          }
+        }
+      }
+    },
+    "Le disque n’a pas pu être éjecté : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The disk could not be ejected: %@"
+          }
+        }
+      }
+    },
+    "Le fichier est déjà présent et identique. Rien à copier.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file is already there and identical. Nothing to copy."
+          }
+        }
+      }
+    },
+    "Le manifeste est enregistré à la racine de la destination, à côté des fichiers copiés. Pour le vérifier sans Nib : `shasum -a 256 -c` ou `xxhsum -c` dans le Terminal, depuis ce dossier.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The manifest is saved at the root of the destination, next to the copied files. To check it without Nib: `shasum -a 256 -c` or `xxhsum -c` in Terminal, from that folder."
+          }
+        }
+      }
+    },
+    "Le reste sera copié normalement.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything else will be copied normally."
+          }
+        }
+      }
+    },
+    "Les %@ fichiers sont déjà présents et identiques. Rien à copier.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All %@ files are already there and identical. Nothing to copy."
+          }
+        }
+      }
+    },
+    "Les destinations sont copiées l’une après l’autre, chacune vérifiée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The destinations are copied one after the other, each one verified."
+          }
+        }
+      }
+    },
+    "Les destinations sont copiées l’une après l’autre. La copie continue dans la barre des menus si la fenêtre est fermée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The destinations are copied one after the other. The copy continues in the menu bar if the window is closed."
+          }
+        }
+      }
+    },
+    "Les disques seront éjectés quand tout sera copié et vérifié": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The disks will be ejected once everything is copied and verified"
+          }
+        }
+      }
+    },
+    "Les fichiers déjà copiés et complets sont conservés.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files already copied in full are kept."
+          }
+        }
+      }
+    },
+    "Les fichiers déjà copiés et complets sont conservés. Les fichiers partiels sont supprimés.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files already copied in full are kept. Partial files are removed."
+          }
+        }
+      }
+    },
+    "Les fichiers déjà copiés seront ignorés.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files already copied will be skipped."
+          }
+        }
+      }
+    },
+    "Les fichiers partiels ont été supprimés.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partial files were removed."
+          }
+        }
+      }
+    },
+    "L’analyse n’a pas pu aboutir": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The analysis could not be completed"
+          }
+        }
+      }
+    },
+    "L’empreinte de chaque fichier, déposée avec la copie : elle permet de vérifier plus tard que rien n’a changé, même sans Nib.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The fingerprint of every file, saved with the copy: it lets you check later that nothing has changed, even without Nib."
+          }
+        }
+      }
+    },
+    "Mac OS étendu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac OS Extended"
+          }
+        }
+      }
+    },
+    "Manifeste": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manifest"
+          }
+        }
+      }
+    },
+    "Manifeste de contrôle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checksum manifest"
+          }
+        }
+      }
+    },
+    "Masquer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide"
+          }
+        }
+      }
+    },
+    "Modifiable à tout moment dans les Réglages de Nib (⌘,).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can change this anytime in Nib Settings (⌘,)."
+          }
+        }
+      }
+    },
+    "Modifier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change"
+          }
+        }
+      }
+    },
+    "Moins d’une minute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Less than a minute"
+          }
+        }
+      }
+    },
+    "Même disque : copie instantanée, sans espace supplémentaire": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Same disk: instant copy, no extra space"
+          }
+        }
+      }
+    },
+    "Même nom, contenu différent (%@). Un seul choix pour toutes les destinations.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Same name, different content (%@). One choice for all destinations."
+          }
+        }
+      }
+    },
+    "Même nom, contenu différent.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Same name, different content."
+          }
+        }
+      }
+    },
+    "Ne plus copier vers cette destination": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop copying to this destination"
+          }
+        }
+      }
+    },
+    "Nib": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nib"
+          }
+        }
+      }
+    },
+    "Nib copie des fichiers vers des disques et des NAS, puis relit chaque fichier copié pour vérifier qu’il est identique à l’original.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nib copies files to disks and NAS drives, then reads back every copied file to check that it is identical to the original."
+          }
+        }
+      }
+    },
+    "Nib démarre dans la barre des menus, sans ouvrir sa fenêtre.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nib starts in the menu bar, without opening its window."
+          }
+        }
+      }
+    },
+    "Nib lit seulement : rien n’est écrit pendant l’analyse.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nib only reads: nothing is written during the analysis."
+          }
+        }
+      }
+    },
+    "Nib peut s’ouvrir à l’ouverture de session, discrètement, dans la barre des menus : un collage depuis le Finder démarre alors sans attendre.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nib can open when you log in, quietly, in the menu bar: a paste from Finder then starts right away."
+          }
+        }
+      }
+    },
+    "Nom (par exemple : Carte caméra)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name (for example: Camera card)"
+          }
+        }
+      }
+    },
+    "Non copiés ou différents": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not copied or different"
+          }
+        }
+      }
+    },
+    "Non copiés ou différents de l’original": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not copied or different from the original"
+          }
+        }
+      }
+    },
+    "Nouveau préréglage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Preset"
+          }
+        }
+      }
+    },
+    "Nouvelle copie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Copy"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Oublier ces éléments": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forget these items"
+          }
+        }
+      }
+    },
+    "Ouvrir Nib": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Nib"
+          }
+        }
+      }
+    },
+    "Ouvrir Nib à l’ouverture de session": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Nib at login"
+          }
+        }
+      }
+    },
+    "Ouvrir Réglages Système": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        }
+      }
+    },
+    "Ouvrir les réglages": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        }
+      }
+    },
+    "Ouvrir les réglages des extensions": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Extension Settings"
+          }
+        }
+      }
+    },
+    "Parcours de la source et de %@ · %@ éléments": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scanning the source and %1$@ · %2$@ items"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Parcours de la source et de %1$@ · %2$@ éléments"
+          }
+        }
+      }
+    },
+    "Pas branché pour l’instant : %@. La copie se fera vers les autres destinations du préréglage.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not connected right now: %@. The copy will go to the preset’s other destinations."
+          }
+        }
+      }
+    },
+    "Pas copié.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not copied."
+          }
+        }
+      }
+    },
+    "Pas traité.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not processed."
+          }
+        }
+      }
+    },
+    "Passer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        }
+      }
+    },
+    "Pause": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause"
+          }
+        }
+      }
+    },
+    "Problèmes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problems"
+          }
+        }
+      }
+    },
+    "Progression": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progress"
+          }
+        }
+      }
+    },
+    "Préréglage « %@ »": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset “%@”"
+          }
+        }
+      }
+    },
+    "Préréglages": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presets"
+          }
+        }
+      }
+    },
+    "Prêt à coller : %lld éléments": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready to paste: %lld items"
+          }
+        }
+      }
+    },
+    "Prêt à coller : « %@ »": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready to paste: “%@”"
+          }
+        }
+      }
+    },
+    "Prêt à copier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready to Copy"
+          }
+        }
+      }
+    },
+    "Prêt à copier vers %lld destinations": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready to copy to %lld destinations"
+          }
+        }
+      }
+    },
+    "Que faire de ces fichiers ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What should happen to these files?"
+          }
+        }
+      }
+    },
+    "Quitter": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit"
+          }
+        }
+      }
+    },
+    "Quitter Nib": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit Nib"
+          }
+        }
+      }
+    },
+    "Quitter Nib l’arrête. Elle reprendra là où elle en était au prochain lancement.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitting Nib stops it. It will resume where it left off the next time Nib opens."
+          }
+        }
+      }
+    },
+    "Rechercher": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        }
+      }
+    },
+    "Relancer la copie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Again"
+          }
+        }
+      }
+    },
+    "Relecture : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading back: %@"
+          }
+        }
+      }
+    },
+    "Remplacer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replace"
+          }
+        }
+      }
+    },
+    "Remplacer et copier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replace and Copy"
+          }
+        }
+      }
+    },
+    "Remplacer la copie en préparation ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replace the copy being prepared?"
+          }
+        }
+      }
+    },
+    "Reprendre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resume"
+          }
+        }
+      }
+    },
+    "Retirer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove"
+          }
+        }
+      }
+    },
+    "Retirer de la liste": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove from the list"
+          }
+        }
+      }
+    },
+    "Retirer des favoris": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove from Favorites"
+          }
+        }
+      }
+    },
+    "Rien de choisi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing chosen"
+          }
+        }
+      }
+    },
+    "Rien n’est écrit avant de cliquer sur Copier.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing is written until you click Copy."
+          }
+        }
+      }
+    },
+    "Rien n’est écrit pendant l’analyse.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing is written during the analysis."
+          }
+        }
+      }
+    },
+    "Réglages": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "Réseau": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network"
+          }
+        }
+      }
+    },
+    "SHA-256 (reconnu comme preuve, plus lent)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SHA-256 (accepted as proof, slower)"
+          }
+        }
+      }
+    },
+    "SSD externe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "External SSD"
+          }
+        }
+      }
+    },
+    "Sombre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dark"
+          }
+        }
+      }
+    },
+    "Supprimer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        }
+      }
+    },
+    "Sur %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On %@"
+          }
+        }
+      }
+    },
+    "Sur la source": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On the source"
+          }
+        }
+      }
+    },
+    "Terminée avec des fichiers non copiés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished with files not copied"
+          }
+        }
+      }
+    },
+    "Terminée avec des problèmes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished with problems"
+          }
+        }
+      }
+    },
+    "Terminée et vérifiée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished and verified"
+          }
+        }
+      }
+    },
+    "Terminée et vérifiée · %@ · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished and verified · %1$@ · %2$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Terminée et vérifiée · %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "Terminée · %@ non copiés · %@ copiés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished · %1$@ not copied · %2$@ copied"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Terminée · %1$@ non copiés · %2$@ copiés"
+          }
+        }
+      }
+    },
+    "Toujours prêt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always Ready"
+          }
+        }
+      }
+    },
+    "Tout est déjà là": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything is already there"
+          }
+        }
+      }
+    },
+    "Tout est déjà là : rien à copier.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything is already there: nothing to copy."
+          }
+        }
+      }
+    },
+    "Tout est déjà sur %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything is already on %@"
+          }
+        }
+      }
+    },
+    "Tout est déjà sur %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything is already on %@."
+          }
+        }
+      }
+    },
+    "Tout est déjà sur les %lld destinations": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything is already on the %lld destinations"
+          }
+        }
+      }
+    },
+    "Tout était déjà là, identique : rien à copier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything was already there and identical: nothing to copy"
+          }
+        }
+      }
+    },
+    "Un disque débranché ou un Mac éteint ? La copie reprend où elle en était.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A disk unplugged or the Mac turned off? The copy resumes where it left off."
+          }
+        }
+      }
+    },
+    "Un manifeste de contrôle (SHA-256) sera déposé avec la copie, pour pouvoir la revérifier plus tard": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A checksum manifest (SHA-256) will be saved with the copy, so it can be checked again later"
+          }
+        }
+      }
+    },
+    "Un manifeste de contrôle (xxHash) sera déposé avec la copie, pour pouvoir la revérifier plus tard": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A checksum manifest (xxHash) will be saved with the copy, so it can be checked again later"
+          }
+        }
+      }
+    },
+    "Un petit fichier déposé avec la copie, qui contient l’empreinte de chaque fichier. Il permet de vérifier plus tard, même sans Nib, que rien n’a changé, ou de prouver à un destinataire que les fichiers sont identiques aux originaux.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A small file saved with the copy that contains the fingerprint of every file. It lets you check later, even without Nib, that nothing has changed, or prove to a recipient that the files are identical to the originals."
+          }
+        }
+      }
+    },
+    "Une analyse d’abord : rien n’est écrit avant de cliquer sur Copier.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An analysis first: nothing is written until you click Copy."
+          }
+        }
+      }
+    },
+    "Une copie est en cours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A copy is in progress"
+          }
+        }
+      }
+    },
+    "Une décision est nécessaire : %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A decision is needed: %@."
+          }
+        }
+      }
+    },
+    "Une vérification ensuite : chaque fichier est relu sur la destination.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Then a verification: every file is read back from the destination."
+          }
+        }
+      }
+    },
+    "Vers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To"
+          }
+        }
+      }
+    },
+    "Voir les fichiers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Files"
+          }
+        }
+      }
+    },
+    "Vérification": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verification"
+          }
+        }
+      }
+    },
+    "Vérification de l’espace et des noms…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking space and names…"
+          }
+        }
+      }
+    },
+    "Vérification en cours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifying"
+          }
+        }
+      }
+    },
+    "Vérification · %@ relus sur %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifying · %1$@ of %2$@ read back"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Vérification · %1$@ relus sur %2$@"
+          }
+        }
+      }
+    },
+    "Vérifiés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verified"
+          }
+        }
+      }
+    },
+    "et %@ autres": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "and %@ more"
+          }
+        }
+      }
+    },
+    "la destination": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the destination"
+          }
+        }
+      }
+    },
+    "les %lld destinations": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the %lld destinations"
+          }
+        }
+      }
+    },
+    "les choisir sur le disque…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "choose them on disk…"
+          }
+        }
+      }
+    },
+    "les destinations": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the destinations"
+          }
+        }
+      }
+    },
+    "macOS attend une autorisation dans Réglages Système.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS is waiting for approval in System Settings."
+          }
+        }
+      }
+    },
+    "manifeste SHA-256": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SHA-256 manifest"
+          }
+        }
+      }
+    },
+    "manifeste xxHash": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "xxHash manifest"
+          }
+        }
+      }
+    },
+    "moins d’une minute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "less than a minute"
+          }
+        }
+      }
+    },
+    "ou": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "or"
+          }
+        }
+      }
+    },
+    "plus récent": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "newer"
+          }
+        }
+      }
+    },
+    "xxHash (rapide)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "xxHash (fast)"
+          }
+        }
+      }
+    },
+    "À copier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To Copy"
+          }
+        }
+      }
+    },
+    "À vérifier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To Check"
+          }
+        }
+      }
+    },
+    "Échec": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed"
+          }
+        }
+      }
+    },
+    "Écraser les versions déjà sur %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overwrite the versions already on %@"
+          }
+        }
+      }
+    },
+    "Éjecter %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eject %@"
+          }
+        }
+      }
+    },
+    "Éjecter les disques": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eject the Disks"
+          }
+        }
+      }
+    },
+    "Éjecter les disques quand tout est copié et vérifié": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eject the disks when everything is copied and verified"
+          }
+        }
+      }
+    },
+    "éjection à la fin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "eject when done"
+          }
+        }
+      }
+    },
+    "≈ %@ restantes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈ %@ left"
+          }
+        }
+      }
+    },
+    "≈ %@, vérification comprise": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈ %@, including verification"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,36 @@
+{
+  "sourceLanguage": "fr",
+  "strings": {
+    "Coller %lld éléments avec Nib": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste %lld Items with Nib"
+          }
+        }
+      }
+    },
+    "Coller « %@ » avec Nib": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste “%@” with Nib"
+          }
+        }
+      }
+    },
+    "Copier avec Nib": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy with Nib"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

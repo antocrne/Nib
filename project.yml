@@ -1,0 +1,121 @@
+# Projet Xcode généré par XcodeGen : `xcodegen generate` (le .xcodeproj n'est pas versionné).
+name: Nib
+options:
+  bundleIdPrefix: app.nib
+  deploymentTarget:
+    macOS: "26.0"
+  # Les textes sont écrits en français dans le code ; Localizable.xcstrings fournit l'anglais.
+  developmentLanguage: fr
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+packages:
+  NibCore:
+    path: Packages/NibCore
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    SWIFT_EMIT_LOC_STRINGS: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+
+targets:
+  Nib:
+    type: application
+    platform: macOS
+    sources:
+      - path: Nib
+      - path: Shared
+    dependencies:
+      - package: NibCore
+      - target: NibFinderExtension
+    settings:
+      base:
+        PRODUCT_NAME: Nib
+        PRODUCT_BUNDLE_IDENTIFIER: app.nib.Nib
+        MARKETING_VERSION: "2.0"
+        CURRENT_PROJECT_VERSION: "3"
+        CODE_SIGN_ENTITLEMENTS: Nib/Nib.entitlements
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_STYLE: Automatic
+        # Signature locale ad hoc : Nib est pour l'instant destiné à ce Mac. Pour distribuer :
+        # renseigner DEVELOPMENT_TEAM, signer « Developer ID Application » puis notariser (voir README).
+        CODE_SIGN_IDENTITY: "-"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Nib/Info.plist
+    info:
+      path: Nib/Info.plist
+      properties:
+        CFBundleDisplayName: Nib
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        # Langue de secours quand le Mac n'est réglé ni en français ni en anglais.
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, fr]
+        LSApplicationCategoryType: public.app-category.utilities
+        LSMinimumSystemVersion: $(MACOSX_DEPLOYMENT_TARGET)
+        NSHumanReadableCopyright: ""
+        # Textes en français ici ; l'anglais est dans Nib/Resources/InfoPlist.xcstrings.
+        NSRemovableVolumesUsageDescription: Nib a besoin d’accéder aux disques amovibles pour y copier des fichiers.
+        NSNetworkVolumesUsageDescription: Nib a besoin d’accéder aux volumes réseau pour y copier des fichiers.
+        NSDesktopFolderUsageDescription: Nib a besoin d’accéder au Bureau pour copier les fichiers choisis.
+        NSDocumentsFolderUsageDescription: Nib a besoin d’accéder au dossier Documents pour copier les fichiers choisis.
+        NSDownloadsFolderUsageDescription: Nib a besoin d’accéder au dossier Téléchargements pour copier les fichiers choisis.
+        # Réveille l'application depuis l'extension Finder (voir Shared/FinderClipboard.swift).
+        CFBundleURLTypes:
+          - CFBundleURLName: app.nib.Nib
+            CFBundleURLSchemes: [nib]
+
+  # « Copier avec Nib » et « Coller avec Nib » dans le menu contextuel du Finder.
+  NibFinderExtension:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: NibFinderExtension
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_NAME: NibFinderExtension
+        PRODUCT_BUNDLE_IDENTIFIER: app.nib.Nib.FinderExtension
+        MARKETING_VERSION: "2.0"
+        CURRENT_PROJECT_VERSION: "3"
+        CODE_SIGN_ENTITLEMENTS: NibFinderExtension/NibFinderExtension.entitlements
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: NibFinderExtension/Info.plist
+    info:
+      path: NibFinderExtension/Info.plist
+      properties:
+        CFBundleDisplayName: Nib
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, fr]
+        LSMinimumSystemVersion: $(MACOSX_DEPLOYMENT_TARGET)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.FinderSync
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).FinderSync
+
+schemes:
+  Nib:
+    build:
+      targets:
+        Nib: all
+      # Recopie l'app signée dans /Applications après chaque build réussi,
+      # pour que l'extension Finder pointe toujours vers une seule copie de l'app.
+      postActions:
+        - name: Install in /Applications
+          settingsTarget: Nib
+          script: |
+            if [ -d "$BUILT_PRODUCTS_DIR/$FULL_PRODUCT_NAME" ]; then
+              rsync -a --delete "$BUILT_PRODUCTS_DIR/$FULL_PRODUCT_NAME/" "/Applications/$FULL_PRODUCT_NAME/"
+            fi
+    run:
+      config: Debug

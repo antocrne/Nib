@@ -1,0 +1,57 @@
+{
+  "brand": "Nib",
+  "tagline": "Copier gros, vérifier tout",
+  "brief": "Nib remplace la copie du Finder pour les gros volumes vers des disques externes, des NAS et des volumes réseau : analyse, rapport, copie, vérification. La plume ne disait rien de ce métier. Le logo doit dire la copie exacte, tenir à 16 px et rester dans la palette de l'app : noir graphite depuis Nib 2.0.",
+  "adjectives": [
+    "exact",
+    "fiable",
+    "sobre",
+    "précis"
+  ],
+  "criteria": "Réussite : évoque la copie sans être l'icône « copier », reconnaissable à 16 px et dans la barre des menus, fonctionne en une couleur, sur fond clair et sombre.",
+  "mockups": [
+    "app-icon",
+    "favicon-tab",
+    "website",
+    "readme",
+    "sticker",
+    "social"
+  ],
+  "nav": [
+    "Fonctions",
+    "Télécharger",
+    "Aide"
+  ],
+  "brand_color": "#8E8E93",
+  "tile_color": "#0B0B0E",
+  "greyscale": false,
+  "final": true,
+  "deck_title": "identité finale",
+  "designer": "",
+  "concepts": [
+    {
+      "name": "Crochets",
+      "symbol": "../couleur/nib-symbole-sur-clair.svg",
+      "lockup": "../couleur/nib-horizontal-sur-clair.svg",
+      "stacked": "../couleur/nib-empile-sur-clair.svg",
+      "symbol_on_tile": "../couleur/nib-symbole-sur-sombre.svg",
+      "lockup_on_tile": "../couleur/nib-horizontal-sur-sombre.svg",
+      "stacked_on_tile": "../couleur/nib-empile-sur-sombre.svg",
+      "symbol_on_dark": "../couleur/nib-symbole-sur-sombre.svg",
+      "lockup_on_dark": "../couleur/nib-horizontal-sur-sombre.svg",
+      "stacked_on_dark": "../couleur/nib-empile-sur-sombre.svg",
+      "idea": "Deux pièces identiques s'emboîtent : retournée à 180°, chacune tombe exactement sur l'autre, l'original et sa copie.",
+      "rationale": [
+        "Deux pièces identiques, à la rotation près : c'est la copie exacte",
+        "Grille de 8, écart constant, coupes nettes : précis comme l'outil",
+        "Le vide central revient en point sur le i du mot nib",
+        "Une version dédiée, calée au pixel, pour 16 px et la barre des menus"
+      ]
+    }
+  ],
+  "recommendation": "Crochets, en noir graphite comme l'app : blanc cassé #F5F5F7 et gris #8E8E93 sur l'encre #0B0B0E, gris et encre sur fond clair.",
+  "next_steps": [
+    "Lancer une recherche de marque avant publication",
+    "Faire valider les teintes d'impression par l'imprimeur"
+  ]
+}
