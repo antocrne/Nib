@@ -37,7 +37,7 @@ targets:
         PRODUCT_NAME: Nib
         PRODUCT_BUNDLE_IDENTIFIER: app.nib.Nib
         MARKETING_VERSION: "2.0"
-        CURRENT_PROJECT_VERSION: "3"
+        CURRENT_PROJECT_VERSION: "4"
         CODE_SIGN_ENTITLEMENTS: Nib/Nib.entitlements
         ENABLE_HARDENED_RUNTIME: YES
         CODE_SIGN_STYLE: Automatic
@@ -83,7 +83,7 @@ targets:
         PRODUCT_NAME: NibFinderExtension
         PRODUCT_BUNDLE_IDENTIFIER: app.nib.Nib.FinderExtension
         MARKETING_VERSION: "2.0"
-        CURRENT_PROJECT_VERSION: "3"
+        CURRENT_PROJECT_VERSION: "4"
         CODE_SIGN_ENTITLEMENTS: NibFinderExtension/NibFinderExtension.entitlements
         ENABLE_HARDENED_RUNTIME: YES
         CODE_SIGN_STYLE: Automatic

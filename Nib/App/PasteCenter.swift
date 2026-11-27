@@ -64,7 +64,8 @@ final class PasteCenter {
         let paste = FinderPaste(sources: sources, destination: Destination.folder(folder))
         pastes.append(paste)
 
-        let options = CopyOptions.nibBeta(manifest: preferences.writeManifest, algorithm: preferences.hashAlgorithm)
+        let options = CopyOptions.nibBeta(manifest: preferences.writeManifest, algorithm: preferences.hashAlgorithm,
+                                          verify: preferences.verifyAfterCopy)
         let request = AnalysisRequest(sources: sources, destination: folder, options: options)
         let analyzer = Analyzer(throughputStore: engine.throughput)
         paste.task = Task {

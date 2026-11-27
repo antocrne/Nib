@@ -258,9 +258,11 @@ private struct PasteRow: View {
 }
 
 /// Copie en cours : barre en deux segments, temps restant, pause et annulation.
-private struct JobRow: View {
+struct JobRow: View {
     @Environment(Engine.self) private var engine
     let entry: QueueEntry
+    /// Afficher cette copie dans la fenêtre (absent dans la barre des menus).
+    var show: (() -> Void)? = nil
 
     var body: some View {
         let info = ProgressInfo(entry: entry)
@@ -277,13 +279,16 @@ private struct JobRow: View {
                         .monospacedDigit()
                 }
                 Spacer(minLength: 4)
+                if let show {
+                    IconButton(systemName: "arrow.up.left.and.arrow.down.right", help: "Afficher dans la fenêtre", action: show)
+                }
                 IconButton(systemName: info.isPaused ? "play.fill" : "pause.fill",
                            help: info.isPaused ? "Reprendre" : "Pause") {
                     engine.togglePause(entry)
                 }
                 IconButton(systemName: "xmark", help: "Annuler") { confirmCancel() }
             }
-            SegmentedProgress(copy: info.copyFill, verify: info.verifyFill, isRunning: info.isRunning, compact: true)
+            SegmentedProgress(copy: info.copyFill, verify: info.verifyFill, isRunning: info.isRunning, verifies: info.verifies, compact: true)
             Text(verbatim: [info.remaining, info.phaseLine].joined(separator: " · "))
                 .font(TypeScale.caption)
                 .foregroundStyle(Theme.secondary)
@@ -342,8 +347,7 @@ private struct FinishedRow: View {
                 IconButton(systemName: "xmark", help: "Retirer de la liste") { engine.forget(summary.id) }
             }
             if summary.finalState != .cancelled {
-                SegmentedProgress(copy: 1, verify: 1, isRunning: false,
-                                  outcome: summary.finalState == .completed ? .success : .failure, compact: true)
+                SegmentedProgress(summary: summary, compact: true)
             }
         }
         .card(padding: 10, radius: 12)
@@ -368,7 +372,9 @@ private struct FinishedRow: View {
     private func line(_ summary: JobReportSummary) -> String {
         switch summary.finalState {
         case .completed:
-            return String(localized: "Terminée et vérifiée · \(Format.files(summary.copiedFiles)) · \(Format.bytes(summary.copiedBytes))")
+            return summary.wasVerified
+                ? String(localized: "Terminée et vérifiée · \(Format.files(summary.copiedFiles)) · \(Format.bytes(summary.copiedBytes))")
+                : String(localized: "Terminée, sans vérification · \(Format.files(summary.copiedFiles)) · \(Format.bytes(summary.copiedBytes))")
         case .cancelled:
             return String(localized: "Annulée · \(Format.files(summary.copiedFiles)) déjà copiés conservés")
         case .failed:

@@ -1,9 +1,9 @@
 import AppKit
 import SwiftUI
 
-/// Couleurs de Nib : noir graphite, sans couleur d'accent.
-/// L'action principale est blanche sur noir (noire sur blanc en thème clair) ; les seules couleurs
-/// sont celles des états : vert (vérifié), orange (décision), rouge (échec ou irréversible).
+/// Couleurs de Nib : noir graphite. L'accent est graphite par défaut (blanc sur noir, noir sur blanc
+/// en thème clair) ou une couleur choisie dans les Réglages ; les couleurs des états restent fixes :
+/// vert (vérifié), orange (décision), rouge (échec ou irréversible).
 enum Theme {
     static let window = Color(light: 0xF5F5F7, dark: 0x0B0B0E)
     static let card = Color(lightWhite: 1, alpha: 1, darkWhite: 1, alpha: 0.05)
@@ -16,12 +16,24 @@ enum Theme {
     static let text = Color(light: 0x1D1D1F, dark: 0xF5F5F7)
     static let secondary = Color(lightHex: 0x6E6E73, alpha: 1, darkHex: 0xEBEBF5, alpha: 0.62)
 
-    /// Action principale, progression, éléments sélectionnés.
-    static let accent = Color(light: 0x1D1D1F, dark: 0xF5F5F7)
+    /// Action principale, progression, éléments sélectionnés : la couleur d'accent choisie
+    /// (graphite par défaut). Les vues se redessinent quand elle change (voir `accentRefresh`).
+    static var accent: Color {
+        let hex = AccentChoice.current.hex
+        return Color(light: hex.light, dark: hex.dark)
+    }
     /// Texte posé sur `accent`.
     static let onAccent = Color(light: 0xFFFFFF, dark: 0x0B0B0E)
-    static let accentTint = Color(lightWhite: 0, alpha: 0.04, darkWhite: 1, alpha: 0.06)
-    static let accentLine = Color(lightWhite: 0, alpha: 0.16, darkWhite: 1, alpha: 0.20)
+    static var accentTint: Color {
+        let choice = AccentChoice.current
+        guard choice != .graphite else { return Color(lightWhite: 0, alpha: 0.04, darkWhite: 1, alpha: 0.06) }
+        return Color(lightHex: choice.hex.light, alpha: 0.08, darkHex: choice.hex.dark, alpha: 0.12)
+    }
+    static var accentLine: Color {
+        let choice = AccentChoice.current
+        guard choice != .graphite else { return Color(lightWhite: 0, alpha: 0.16, darkWhite: 1, alpha: 0.20) }
+        return Color(lightHex: choice.hex.light, alpha: 0.35, darkHex: choice.hex.dark, alpha: 0.40)
+    }
 
     static let success = Color(light: 0x1A7F37, dark: 0x3DD068)
     static let successTint = Color(lightHex: 0x1A7F37, alpha: 0.12, darkHex: 0x3DD068, alpha: 0.15)
@@ -76,6 +88,25 @@ extension Color {
             let isDark = appearance.bestMatch(from: [.aqua, .darkAqua]) == .darkAqua
             return NSColor(white: isDark ? darkWhite : lightWhite, alpha: isDark ? darkAlpha : lightAlpha)
         })
+    }
+}
+
+// MARK: - Couleur d'accent
+
+extension View {
+    /// Redessine la vue quand la couleur d'accent change dans les Réglages.
+    func accentRefresh() -> some View {
+        modifier(AccentRefresh())
+    }
+}
+
+private struct AccentRefresh: ViewModifier {
+    @AppStorage(AccentChoice.storageKey) private var accent: AccentChoice = .default
+
+    func body(content: Content) -> some View {
+        content
+            .tint(Theme.accent)
+            .id(accent)
     }
 }
 

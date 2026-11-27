@@ -26,6 +26,8 @@ final class Preferences {
     /// Déposer un manifeste de contrôle avec chaque copie.
     var writeManifest: Bool { didSet { save() } }
     var hashAlgorithm: HashAlgorithm { didSet { save() } }
+    /// Relire chaque fichier copié et le comparer à l'original (activé par défaut).
+    var verifyAfterCopy: Bool { didSet { save() } }
     var onboardingDone: Bool { didSet { save() } }
 
     @ObservationIgnored private let defaults: UserDefaults
@@ -36,6 +38,7 @@ final class Preferences {
         static let presets = "presets"
         static let manifest = "writeManifest"
         static let algorithm = "hashAlgorithm"
+        static let verify = "verifyAfterCopy"
         static let onboarding = "onboardingDone"
     }
 
@@ -46,6 +49,7 @@ final class Preferences {
         presets = defaults.data(forKey: Key.presets).flatMap { try? JSONDecoder().decode([Preset].self, from: $0) } ?? []
         writeManifest = defaults.object(forKey: Key.manifest) as? Bool ?? false
         hashAlgorithm = defaults.string(forKey: Key.algorithm).flatMap(HashAlgorithm.init(rawValue:)) ?? .xxh64
+        verifyAfterCopy = defaults.object(forKey: Key.verify) as? Bool ?? true
         onboardingDone = defaults.bool(forKey: Key.onboarding)
     }
 
@@ -55,6 +59,7 @@ final class Preferences {
         defaults.set(try? JSONEncoder().encode(presets), forKey: Key.presets)
         defaults.set(writeManifest, forKey: Key.manifest)
         defaults.set(hashAlgorithm.rawValue, forKey: Key.algorithm)
+        defaults.set(verifyAfterCopy, forKey: Key.verify)
         defaults.set(onboardingDone, forKey: Key.onboarding)
     }
 

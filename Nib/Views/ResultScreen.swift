@@ -24,8 +24,7 @@ struct ResultScreen: View {
                 }
 
                 // La barre de la copie, figée sur son résultat : verte si tout est arrivé intact.
-                SegmentedProgress(copy: 1, verify: 1, isRunning: false,
-                                  outcome: summary.finalState == .completed ? .success : .failure)
+                SegmentedProgress(summary: summary)
                     .frame(maxWidth: 440)
 
                 VStack(spacing: 0) {
@@ -206,6 +205,7 @@ private struct MultipleResult: View {
         let problems = flow.reports.reduce(0) { $0 + $1.summary.problemCount }
         let failures = flow.reports.flatMap(\.failures)
         let allCompleted = !states.isEmpty && states.allSatisfy { $0 == .completed }
+        let allVerified = flow.reports.allSatisfy(\.summary.wasVerified)
         let hasProblems = states.contains { $0 == .completedWithErrors || $0 == .failed }
         VStack(spacing: 18) {
             VStack(spacing: 8) {
@@ -216,7 +216,7 @@ private struct MultipleResult: View {
                 } else {
                     StatusBadge(systemName: "xmark", color: Theme.secondary, tint: Theme.neutralTint)
                 }
-                Text(verbatim: title(allCompleted: allCompleted, hasProblems: hasProblems, problems: problems))
+                Text(verbatim: title(allCompleted: allCompleted, verified: allVerified, hasProblems: hasProblems, problems: problems))
                     .font(TypeScale.title)
                     .multilineTextAlignment(.center)
             }
@@ -237,7 +237,7 @@ private struct MultipleResult: View {
                     .frame(maxWidth: 480)
             }
 
-            if allCompleted {
+            if allCompleted && allVerified {
                 Text("Chaque fichier a été relu sur chaque destination et comparé à l’original.")
                     .font(TypeScale.caption)
                     .foregroundStyle(Theme.secondary)
@@ -247,9 +247,11 @@ private struct MultipleResult: View {
         .frame(maxWidth: .infinity)
     }
 
-    private func title(allCompleted: Bool, hasProblems: Bool, problems: Int) -> String {
+    private func title(allCompleted: Bool, verified: Bool, hasProblems: Bool, problems: Int) -> String {
         if allCompleted {
-            return String(localized: "Copie terminée et vérifiée sur \(flow.targets.count) destinations")
+            return verified
+                ? String(localized: "Copie terminée et vérifiée sur \(flow.targets.count) destinations")
+                : String(localized: "Copie terminée sur \(flow.targets.count) destinations")
         }
         if hasProblems {
             return problems == 1
@@ -306,8 +308,7 @@ private struct TargetResultRow: View {
                 }
             }
             if summary.finalState != .cancelled {
-                SegmentedProgress(copy: 1, verify: 1, isRunning: false,
-                                  outcome: summary.finalState == .completed ? .success : .failure, compact: true)
+                SegmentedProgress(summary: summary, compact: true)
             }
         }
         .card(padding: 12, radius: 12)

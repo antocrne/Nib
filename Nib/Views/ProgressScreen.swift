@@ -66,7 +66,9 @@ private struct MultipleProgress: View {
             if let entry, entry.state == .running || entry.state == .verifying {
                 let p = entry.progress
                 guard var left = p.estimatedRemaining else { return String(localized: "Calcul du temps restant…") }
-                if p.phase == .copying, p.bytesPerSecond > 0 { left += Double(p.totalBytes) / p.bytesPerSecond }
+                if entry.options.verifyAfterCopy, p.phase == .copying, p.bytesPerSecond > 0 {
+                    left += Double(p.totalBytes) / p.bytesPerSecond
+                }
                 seconds += left
             } else {
                 seconds += target.digest?.plan.summary.estimatedDuration ?? 0
@@ -104,10 +106,9 @@ private struct TargetProgressRow: View {
                 }
             }
             if let report {
-                SegmentedProgress(copy: 1, verify: 1, isRunning: false,
-                                  outcome: report.summary.finalState == .completed ? .success : .failure, compact: true)
+                SegmentedProgress(summary: report.summary, compact: true)
             } else {
-                SegmentedProgress(copy: info.copyFill, verify: info.verifyFill, isRunning: info.isRunning, compact: true)
+                SegmentedProgress(copy: info.copyFill, verify: info.verifyFill, isRunning: info.isRunning, verifies: info.verifies, compact: true)
             }
         }
         .card(padding: 10, radius: 12)
@@ -116,7 +117,7 @@ private struct TargetProgressRow: View {
     private func status(info: ProgressInfo, report: JobReport?) -> String {
         if let report {
             switch report.summary.finalState {
-            case .completed: return String(localized: "Terminée et vérifiée")
+            case .completed: return report.summary.wasVerified ? String(localized: "Terminée et vérifiée") : String(localized: "Terminée, sans vérification")
             case .cancelled: return String(localized: "Annulée")
             default: return String(localized: "Terminée avec des problèmes")
             }
@@ -164,7 +165,7 @@ private struct SingleProgress: View {
             }
             .padding(.horizontal, 4)
 
-            SegmentedProgress(copy: info.copyFill, verify: info.verifyFill, isRunning: info.isRunning)
+            SegmentedProgress(copy: info.copyFill, verify: info.verifyFill, isRunning: info.isRunning, verifies: info.verifies)
 
             VStack(alignment: .leading, spacing: 4) {
                 if let file = info.currentFile {
@@ -203,15 +204,18 @@ struct ProgressInfo {
     var isVerifying = false
     var chipLabel = ""
     var isPaused = false
+    /// La copie sera relue : sans vérification, la barre n'a qu'un segment.
+    var verifies = true
 
     init(entry: QueueEntry?) {
         guard let entry else { return }
         let p = entry.progress
+        verifies = entry.options.verifyAfterCopy
         let verifying = p.phase == .verifying || entry.state == .verifying
         isVerifying = verifying
         copyFill = verifying ? 1 : p.fraction
         verifyFill = verifying ? p.fraction : 0
-        overall = Self.copyShare * copyFill + (1 - Self.copyShare) * verifyFill
+        overall = verifies ? Self.copyShare * copyFill + (1 - Self.copyShare) * verifyFill : copyFill
         percent = Format.percent(overall)
 
         isPaused = entry.state == .paused || entry.state == .interrupted
@@ -232,7 +236,7 @@ struct ProgressInfo {
             chipLabel = verifying ? String(localized: "Vérification en cours") : String(localized: "Copie en cours")
             if var seconds = p.estimatedRemaining {
                 // Pendant la copie, la vérification relira tout : on l'ajoute, au même débit.
-                if !verifying, p.bytesPerSecond > 0 { seconds += Double(p.totalBytes) / p.bytesPerSecond }
+                if verifies, !verifying, p.bytesPerSecond > 0 { seconds += Double(p.totalBytes) / p.bytesPerSecond }
                 remaining = seconds < 60
                     ? String(localized: "Moins d’une minute")
                     : String(localized: "≈ \(Format.duration(seconds)) restantes")
@@ -268,13 +272,18 @@ struct SegmentedProgress: View {
     let copy: Double
     let verify: Double
     let isRunning: Bool
+    /// Sans vérification, la copie occupe toute la barre.
+    var verifies = true
     var outcome: Outcome = .inProgress
     /// Version de la barre des menus : plus fine, sans légende.
     var compact = false
 
+    private var copyShare: Double { verifies ? ProgressInfo.copyShare : 1 }
+
     private var copyDone: Bool { copy >= 1 }
 
     private var copyColor: Color {
+        if !verifies, outcome == .failure { return Theme.danger }
         if copyDone { return Theme.success }
         return isRunning ? Theme.accent : Theme.secondary
     }
@@ -294,11 +303,13 @@ struct SegmentedProgress: View {
                 HStack(spacing: 4) {
                     GlowingBar(fraction: copy, color: copyColor,
                                pulsing: isRunning && !copyDone, glowing: copyDone || isRunning)
-                        .frame(width: width * ProgressInfo.copyShare)
-                    GlowingBar(fraction: verify, color: verifyColor,
-                               pulsing: isRunning && copyDone && outcome == .inProgress,
-                               glowing: outcome != .inProgress || (isRunning && copyDone))
-                        .frame(width: width * (1 - ProgressInfo.copyShare))
+                        .frame(width: verifies ? width * copyShare : proxy.size.width)
+                    if verifies {
+                        GlowingBar(fraction: verify, color: verifyColor,
+                                   pulsing: isRunning && copyDone && outcome == .inProgress,
+                                   glowing: outcome != .inProgress || (isRunning && copyDone))
+                            .frame(width: width * (1 - copyShare))
+                    }
                 }
             }
             .frame(height: compact ? 5 : 8)
@@ -307,10 +318,18 @@ struct SegmentedProgress: View {
                 GeometryReader { proxy in
                     let width = max(0, proxy.size.width - 4)
                     HStack(spacing: 4) {
-                        StepLabel(title: "Copie", done: copyDone, failed: false)
-                            .frame(width: width * ProgressInfo.copyShare, alignment: .leading)
-                        StepLabel(title: "Vérification", done: outcome == .success, failed: outcome == .failure)
-                            .frame(width: width * (1 - ProgressInfo.copyShare), alignment: .leading)
+                        if verifies {
+                            StepLabel(title: "Copie", done: copyDone, failed: false)
+                                .frame(width: width * copyShare, alignment: .leading)
+                            StepLabel(title: "Vérification", done: outcome == .success, failed: outcome == .failure)
+                                .frame(width: width * (1 - copyShare), alignment: .leading)
+                        } else {
+                            StepLabel(title: "Copie", done: copyDone && outcome != .failure, failed: outcome == .failure)
+                            Spacer(minLength: 8)
+                            Text("Sans vérification")
+                                .font(TypeScale.caption)
+                                .foregroundStyle(Theme.secondary)
+                        }
                     }
                 }
                 .frame(height: 14)
@@ -318,7 +337,22 @@ struct SegmentedProgress: View {
         }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text("Progression"))
-        .accessibilityValue(Text(verbatim: Format.percent(ProgressInfo.copyShare * copy + (1 - ProgressInfo.copyShare) * verify)))
+        .accessibilityValue(Text(verbatim: Format.percent(copyShare * copy + (1 - copyShare) * verify)))
+    }
+}
+
+extension SegmentedProgress {
+    /// La barre figée sur le résultat d'une copie terminée.
+    init(summary: JobReportSummary, compact: Bool = false) {
+        self.init(copy: 1, verify: 1, isRunning: false, verifies: summary.wasVerified,
+                  outcome: summary.finalState == .completed ? .success : .failure, compact: compact)
+    }
+}
+
+extension JobReportSummary {
+    /// Les fichiers copiés ont été relus (les clones APFS n'ont pas besoin de l'être).
+    var wasVerified: Bool {
+        verifiedFiles + verificationFailures > 0 || copiedFiles <= clonedFiles
     }
 }
 

@@ -6,6 +6,7 @@ import NibCore
 struct SettingsView: View {
     @Environment(Preferences.self) private var preferences
     @AppStorage(Appearance.storageKey) private var appearance: Appearance = .default
+    @AppStorage(AccentChoice.storageKey) private var accent: AccentChoice = .default
     @State private var extensionEnabled = FIFinderSyncController.isExtensionEnabled
     @State private var launchAtLogin = LaunchAtLogin.isEnabled
     @State private var loginNeedsApproval = LaunchAtLogin.requiresApproval
@@ -22,6 +23,17 @@ struct SettingsView: View {
                 Text("Automatique suit le réglage de macOS.")
                     .font(TypeScale.caption)
                     .foregroundStyle(Theme.secondary)
+                LabeledContent("Couleur d’accent") {
+                    HStack(spacing: 10) {
+                        ForEach(AccentChoice.allCases) { choice in
+                            AccentSwatch(choice: choice, isSelected: accent == choice) { accent = choice }
+                        }
+                    }
+                }
+                Text(verbatim: String(localized: "Bouton principal, sélection et progression de la copie. Vert, orange et rouge restent réservés aux états."))
+                    .font(TypeScale.caption)
+                    .foregroundStyle(Theme.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
 
             Section("Général") {
@@ -45,6 +57,11 @@ struct SettingsView: View {
             }
 
             Section("Copie") {
+                Toggle("Vérifier après la copie", isOn: $preferences.verifyAfterCopy)
+                Text("Réglage par défaut, modifiable pour chaque copie dans la fenêtre. Chaque fichier copié est relu sur la destination et comparé à l’original.")
+                    .font(TypeScale.caption)
+                    .foregroundStyle(Theme.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
                 Toggle("Déposer un manifeste de contrôle avec chaque copie", isOn: $preferences.writeManifest)
                 ManifestExplanation()
                 if preferences.writeManifest {
@@ -126,5 +143,29 @@ struct SettingsView: View {
             loginError = error.localizedDescription
         }
         refresh()
+    }
+}
+
+/// Pastille de couleur d'accent, entourée quand elle est choisie.
+private struct AccentSwatch: View {
+    let choice: AccentChoice
+    let isSelected: Bool
+    let action: () -> Void
+
+    var body: some View {
+        let hex = choice.hex
+        Button(action: action) {
+            Circle()
+                .fill(Color(light: hex.light, dark: hex.dark))
+                .overlay(Circle().strokeBorder(Theme.cardBorder))
+                .frame(width: 18, height: 18)
+                .padding(3)
+                .overlay(Circle().strokeBorder(isSelected ? Theme.text : .clear, lineWidth: 1.5))
+                .contentShape(Circle())
+        }
+        .buttonStyle(.plain)
+        .help(Text(choice.title))
+        .accessibilityLabel(Text(choice.title))
+        .accessibilityAddTraits(isSelected ? .isSelected : [])
     }
 }

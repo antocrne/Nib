@@ -178,8 +178,7 @@ private struct HistoryDetail: View {
                 }
 
                 if summary.finalState != .cancelled {
-                    SegmentedProgress(copy: 1, verify: 1, isRunning: false,
-                                      outcome: summary.finalState == .completed ? .success : .failure)
+                    SegmentedProgress(summary: summary)
                 }
 
                 VStack(spacing: 0) {
@@ -254,7 +253,7 @@ private struct HistoryDetail: View {
 
     private var title: String {
         switch summary.finalState {
-        case .completed: String(localized: "Terminée et vérifiée")
+        case .completed: summary.wasVerified ? String(localized: "Terminée et vérifiée") : String(localized: "Terminée, sans vérification")
         case .cancelled: String(localized: "Annulée")
         case .failed: String(localized: "Échec")
         default: String(localized: "Terminée avec des fichiers non copiés")

@@ -121,7 +121,9 @@ struct ReadyCard: View {
                     }
                 }
                 InfoLine(systemName: "arrow.down.to.line",
-                         text: String(localized: "Les destinations sont copiées l’une après l’autre, chacune vérifiée."))
+                         text: flow.verifies
+                            ? String(localized: "Les destinations sont copiées l’une après l’autre, chacune vérifiée.")
+                            : String(localized: "Les destinations sont copiées l’une après l’autre, sans vérification."))
             } else if let digest = flow.digest {
                 let summary = digest.plan.summary
                 Text(verbatim: "\(Format.files(summary.transferFiles)) · \(Format.bytes(summary.transferBytes))")
@@ -129,7 +131,9 @@ struct ReadyCard: View {
                     .monospacedDigit()
                 VStack(alignment: .leading, spacing: 6) {
                     InfoLine(systemName: "clock",
-                             text: String(localized: "≈ \(Format.duration(summary.estimatedDuration)), vérification comprise"))
+                             text: flow.verifies
+                                ? String(localized: "≈ \(Format.duration(summary.estimatedDuration)), vérification comprise")
+                                : String(localized: "≈ \(Format.duration(summary.estimatedDuration)), sans vérification"))
                     InfoLine(systemName: "equal.circle", text: Self.identicalLine(summary.identicalFiles))
                     if let destination = flow.destination {
                         InfoLine(systemName: "externaldrive",
@@ -200,7 +204,9 @@ private struct OptionsLines: View {
                                 : String(localized: "Un manifeste de contrôle (xxHash) sera déposé avec la copie, pour pouvoir la revérifier plus tard"))
                 }
                 if flow.ejectsWhenDone {
-                    InfoLine(systemName: "eject", text: String(localized: "Les disques seront éjectés quand tout sera copié et vérifié"))
+                    InfoLine(systemName: "eject", text: flow.verifies
+                             ? String(localized: "Les disques seront éjectés quand tout sera copié et vérifié")
+                             : String(localized: "Les disques seront éjectés quand tout sera copié"))
                 }
             }
         }

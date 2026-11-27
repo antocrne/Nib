@@ -351,6 +351,16 @@
         }
       }
     },
+    "Afficher dans la fenêtre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in the window"
+          }
+        }
+      }
+    },
     "Afficher dans le Finder": {
       "localizations": {
         "en": {
@@ -611,6 +621,16 @@
         }
       }
     },
+    "Autres copies": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other copies"
+          }
+        }
+      }
+    },
     "Bienvenue dans Nib": {
       "localizations": {
         "en": {
@@ -621,12 +641,42 @@
         }
       }
     },
+    "Bleu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blue"
+          }
+        }
+      }
+    },
+    "Bouton principal, sélection et progression de la copie. Vert, orange et rouge restent réservés aux états.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Main button, selection and copy progress. Green, orange and red stay reserved for statuses."
+          }
+        }
+      }
+    },
     "Calcul du temps restant…": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Estimating time remaining…"
+          }
+        }
+      }
+    },
+    "Cette copie continue ; la suivante attendra son tour si elle vise le même disque.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This copy keeps going; the next one waits its turn if it uses the same disk."
           }
         }
       }
@@ -657,6 +707,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Every file was read back from each destination and compared with the original."
+          }
+        }
+      }
+    },
+    "Chaque fichier est relu sur la destination et comparé à l’original. Plus sûr, mais plus long.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each file is read back from the destination and compared with the original. Safer, but slower."
           }
         }
       }
@@ -707,6 +767,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Choose what to copy, then where."
+          }
+        }
+      }
+    },
+    "Choisir un dossier sur ce disque": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a folder on this disk"
+          }
+        }
+      }
+    },
+    "Choisir un dossier à l’intérieur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a folder inside"
           }
         }
       }
@@ -923,6 +1003,16 @@
         }
       }
     },
+    "Copie terminée sur %lld destinations": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy finished on %lld destinations"
+          }
+        }
+      }
+    },
     "Copie terminée, %@ fichiers non copiés": {
       "localizations": {
         "en": {
@@ -959,6 +1049,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Copy finished, 1 file not copied."
+          }
+        }
+      }
+    },
+    "Copie terminée, sans vérification : %@ (%@).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy finished, not verified: %1$@ (%2$@)."
           }
         }
       }
@@ -1079,6 +1179,16 @@
         }
       }
     },
+    "Copies en cours et en attente": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies running and waiting"
+          }
+        }
+      }
+    },
     "Copiés": {
       "localizations": {
         "en": {
@@ -1095,6 +1205,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Copied and verified"
+          }
+        }
+      }
+    },
+    "Couleur d’accent": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accent color"
+          }
+        }
+      }
+    },
+    "Cuivre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copper"
           }
         }
       }
@@ -1399,6 +1529,16 @@
         }
       }
     },
+    "Graphite": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Graphite"
+          }
+        }
+      }
+    },
     "Général": {
       "localizations": {
         "en": {
@@ -1615,12 +1755,32 @@
         }
       }
     },
+    "Les destinations sont copiées l’une après l’autre, sans vérification.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Destinations are copied one after another, without verification."
+          }
+        }
+      }
+    },
     "Les destinations sont copiées l’une après l’autre. La copie continue dans la barre des menus si la fenêtre est fermée.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "The destinations are copied one after the other. The copy continues in the menu bar if the window is closed."
+          }
+        }
+      }
+    },
+    "Les disques seront éjectés quand tout sera copié": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The disks will be ejected once everything is copied"
           }
         }
       }
@@ -1915,6 +2075,16 @@
         }
       }
     },
+    "Options": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Options"
+          }
+        }
+      }
+    },
     "Oublier ces éléments": {
       "localizations": {
         "en": {
@@ -2041,6 +2211,16 @@
         }
       }
     },
+    "Plus rapide, mais rien ne garantit que les fichiers copiés sont identiques aux originaux.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faster, but nothing guarantees that the copied files are identical to the originals."
+          }
+        }
+      }
+    },
     "Problèmes": {
       "localizations": {
         "en": {
@@ -2057,6 +2237,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Progress"
+          }
+        }
+      }
+    },
+    "Prune": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plum"
+          }
+        }
+      }
+    },
+    "Préparer une autre copie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prepare another copy"
           }
         }
       }
@@ -2291,6 +2491,26 @@
         }
       }
     },
+    "Rose": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pink"
+          }
+        }
+      }
+    },
+    "Réglage par défaut, modifiable pour chaque copie dans la fenêtre. Chaque fichier copié est relu sur la destination et comparé à l’original.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Default setting, adjustable for each copy in the window. Each copied file is read back from the destination and compared with the original."
+          }
+        }
+      }
+    },
     "Réglages": {
       "localizations": {
         "en": {
@@ -2327,6 +2547,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "External SSD"
+          }
+        }
+      }
+    },
+    "Sans vérification": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No verification"
+          }
+        }
+      }
+    },
+    "Si le disque est déjà occupé par une autre copie, celle-ci attendra son tour.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If the disk is already busy with another copy, this one will wait its turn."
           }
         }
       }
@@ -2429,6 +2669,26 @@
           "stringUnit": {
             "state": "new",
             "value": "Terminée · %1$@ non copiés · %2$@ copiés"
+          }
+        }
+      }
+    },
+    "Terminée, sans vérification": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished, not verified"
+          }
+        }
+      }
+    },
+    "Terminée, sans vérification · %@ · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished, not verified · %1$@ · %2$@"
           }
         }
       }
@@ -2649,6 +2909,16 @@
         }
       }
     },
+    "Vérifier après la copie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verify after copying"
+          }
+        }
+      }
+    },
     "Vérifiés": {
       "localizations": {
         "en": {
@@ -2865,6 +3135,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "≈ %@ left"
+          }
+        }
+      }
+    },
+    "≈ %@, sans vérification": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈ %@, without verification"
           }
         }
       }

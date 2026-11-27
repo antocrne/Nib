@@ -27,7 +27,9 @@ struct BottomBar: View {
                 .disabled(true)
 
         case .ready:
-            Caption(text: String(localized: "Rien n’est écrit avant de cliquer sur Copier."))
+            Caption(text: flow.otherEntries.isEmpty
+                    ? String(localized: "Rien n’est écrit avant de cliquer sur Copier.")
+                    : String(localized: "Si le disque est déjà occupé par une autre copie, celle-ci attendra son tour."))
             Spacer()
             Button("Copier") { flow.copy() }
                 .buttonStyle(.primary)
@@ -85,6 +87,14 @@ struct BottomBar: View {
                                : info.chipLabel,
                            color: info.tint, isRunning: info.isRunning)
                 Spacer()
+                Button {
+                    flow.newCopy()
+                } label: {
+                    Label("Préparer une autre copie", systemImage: "plus")
+                }
+                .buttonStyle(.glass)
+                .controlSize(.large)
+                .help("Cette copie continue ; la suivante attendra son tour si elle vise le même disque.")
                 Button {
                     flow.togglePause()
                 } label: {

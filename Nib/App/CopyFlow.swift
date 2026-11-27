@@ -61,6 +61,7 @@ final class CopyFlow {
     @ObservationIgnored private var analysisTask: Task<Void, Never>?
     @ObservationIgnored private var generation = 0
     @ObservationIgnored private var suspendRebuild = false
+    @ObservationIgnored private var rebuildGeneration = 0
     /// Rapports arrivés avant que l'identifiant de la tâche soit connu (copie très courte).
     @ObservationIgnored private var earlyReports: [UUID: JobReport] = [:]
 
@@ -118,8 +119,23 @@ final class CopyFlow {
     var hashAlgorithm: HashAlgorithm { preset?.hashAlgorithm ?? preferences.hashAlgorithm }
     var ejectsWhenDone: Bool { preset?.ejectWhenDone ?? false }
 
+    /// Relire chaque fichier copié sur la destination et le comparer à l'original.
+    /// Réglable sur l'écran de préparation ; le choix est retenu pour les copies suivantes.
+    var verifies: Bool {
+        get { preferences.verifyAfterCopy }
+        set {
+            guard newValue != preferences.verifyAfterCopy, canEditRoute else { return }
+            preferences.verifyAfterCopy = newValue
+            // L'analyse reste valable : seuls le plan et la durée estimée changent.
+            for index in targets.indices {
+                targets[index].analysis = targets[index].analysis?.settingVerification(newValue)
+            }
+            rebuildDigests()
+        }
+    }
+
     private var copyOptions: CopyOptions {
-        .nibBeta(manifest: writesManifest, algorithm: hashAlgorithm)
+        .nibBeta(manifest: writesManifest, algorithm: hashAlgorithm, verify: verifies)
     }
 
     // MARK: Choix
@@ -181,6 +197,23 @@ final class CopyFlow {
         analyzeIfReady()
     }
 
+    /// Remplace une destination par un dossier choisi à l'intérieur (un disque, puis un dossier de ce disque).
+    /// Si elle n'était pas choisie, le dossier devient la destination.
+    func replace(_ destination: Destination, with folder: Destination) {
+        guard canEditRoute else { return }
+        let key = destination.url.standardizedFileURL
+        guard let index = targets.firstIndex(where: { $0.destination.url.standardizedFileURL == key }) else {
+            if NSEvent.modifierFlags.contains(.command) && !targets.isEmpty { add(folder) } else { choose(folder) }
+            return
+        }
+        if isSelected(folder) {
+            targets.remove(at: index)
+        } else {
+            targets[index] = Target(destination: folder)
+        }
+        analyzeIfReady()
+    }
+
     /// Revient au choix : la source reste, les destinations sont à choisir de nouveau.
     func modify() {
         cancelAnalysis()
@@ -188,7 +221,8 @@ final class CopyFlow {
         stage = .choosing
     }
 
-    /// Repart de zéro. Jamais pendant une copie, pour ne pas perdre un travail en route.
+    /// Repart de zéro. Pendant une copie, la fenêtre s'en détache : elle continue (barre des menus,
+    /// liste « Autres copies »), et on peut en préparer une autre qui attendra son tour si besoin.
     func newCopy() {
         guard canStartNewCopy else { return }
         cancelAnalysis()
@@ -197,6 +231,7 @@ final class CopyFlow {
         preset = nil
         ejected = false
         confirmingCancel = false
+        earlyReports = [:]
         stage = .choosing
     }
 
@@ -207,7 +242,24 @@ final class CopyFlow {
         addSources(sources)
     }
 
-    var canStartNewCopy: Bool { stage != .copying }
+    var canStartNewCopy: Bool { !isStarting }
+
+    /// Copies du moteur qui ne sont pas celle affichée par la fenêtre (lancées avant, ou depuis le Finder).
+    var otherEntries: [QueueEntry] {
+        let mine = Set(targets.compactMap(\.jobID))
+        return engine.activeEntries.filter { !mine.contains($0.id) }
+    }
+
+    /// Affiche dans la fenêtre la progression d'une autre copie. Jamais par-dessus un choix en préparation.
+    func show(_ entry: QueueEntry) {
+        guard !isPreparing, !isStarting else { return }
+        cancelAnalysis()
+        preset = nil
+        ejected = false
+        confirmingCancel = false
+        earlyReports = [:]
+        attach(entry)
+    }
 
     /// Un choix est en préparation dans la fenêtre : le remplacer ferait perdre quelque chose.
     var isPreparing: Bool {
@@ -290,10 +342,15 @@ final class CopyFlow {
                 return all
             }
             guard generation == self.generation, !Task.isCancelled else { return }
+            // La vérification a pu être activée ou désactivée pendant l'analyse.
+            let verifies = self.verifies
+            var needsRebuild = false
             for (index, result, digest) in outcomes where index < targets.count {
                 switch result {
                 case .success(let analysis):
-                    targets[index].analysis = analysis
+                    let matches = analysis.request.options.verifyAfterCopy == verifies
+                    needsRebuild = needsRebuild || !matches
+                    targets[index].analysis = matches ? analysis : analysis.settingVerification(verifies)
                     targets[index].digest = digest
                 case .failure(let error):
                     if error is CancellationError { return }
@@ -301,6 +358,7 @@ final class CopyFlow {
                 }
             }
             stage = aggregateStage()
+            if needsRebuild { rebuildDigests() }
         }
     }
 
@@ -342,6 +400,8 @@ final class CopyFlow {
     private func rebuildDigests() {
         guard !suspendRebuild else { return }
         let policy = self.policy
+        rebuildGeneration += 1
+        let generation = rebuildGeneration
         let work = targets.enumerated().compactMap { index, target in target.analysis.map { (index, $0) } }
         guard !work.isEmpty else { return }
         isRebuilding = true
@@ -349,7 +409,7 @@ final class CopyFlow {
             let digests = await Task.detached(priority: .userInitiated) {
                 work.map { ($0.0, AnalysisDigest(analysis: $0.1, policy: policy)) }
             }.value
-            guard policy == self.policy else { return }
+            guard generation == rebuildGeneration else { return }
             for (index, digest) in digests where index < targets.count && targets[index].analysis != nil {
                 targets[index].digest = digest
             }

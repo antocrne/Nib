@@ -15,6 +15,7 @@ struct NibApp: App {
                 .environment(app.opener)
                 .environment(app.preferences)
                 .environment(app.engine)
+                .accentRefresh()
                 .frame(minWidth: 760, minHeight: 560)
         }
         .windowStyle(.hiddenTitleBar)
@@ -40,6 +41,7 @@ struct NibApp: App {
 
         MenuBarExtra {
             MenuBarPanel()
+                .accentRefresh()
                 .environment(app.engine)
                 .environment(app.pastes)
                 .environment(app.opener)
@@ -53,6 +55,7 @@ struct NibApp: App {
 
         Settings {
             SettingsView()
+                .accentRefresh()
                 .environment(app.preferences)
         }
     }

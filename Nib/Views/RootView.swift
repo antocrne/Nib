@@ -113,17 +113,21 @@ private struct StageContent: View {
             case .analyzing:
                 RouteCard()
                 AnalyzingCard()
+                VerifyOptionRow()
             case .ready:
                 RouteCard()
                 ReadyCard()
+                VerifyOptionRow()
                 ProblemsCard()
             case .decision:
                 RouteCard()
                 DecisionCard()
+                VerifyOptionRow()
                 ProblemsCard()
             case .blocked:
                 RouteCard()
                 BlockedCard()
+                VerifyOptionRow()
             case .nothingToCopy:
                 NothingToCopyView()
             case .copying:
@@ -133,7 +137,27 @@ private struct StageContent: View {
             case .cancelled:
                 CancelledScreen()
             }
+            OtherCopies()
         }
         .transition(.opacity)
+    }
+}
+
+/// Copies qui tournent ou attendent leur tour pendant qu'on en prépare une autre dans la fenêtre.
+/// Celles qui visent le même disque passent l'une après l'autre ; les autres tournent en même temps.
+private struct OtherCopies: View {
+    @Environment(CopyFlow.self) private var flow
+
+    var body: some View {
+        let entries = flow.otherEntries
+        if !entries.isEmpty {
+            VStack(alignment: .leading, spacing: 6) {
+                SectionLabel(title: flow.stage == .copying ? "Autres copies" : "Copies en cours et en attente")
+                ForEach(entries) { entry in
+                    JobRow(entry: entry, show: flow.isPreparing ? nil : { flow.show(entry) })
+                }
+            }
+            .padding(.top, 8)
+        }
     }
 }

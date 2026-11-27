@@ -137,10 +137,10 @@ final class Engine {
 
 extension CopyOptions {
     /// Les règles de Nib, pour la fenêtre comme pour les collages.
-    static func nibBeta(manifest: Bool, algorithm: HashAlgorithm) -> CopyOptions {
+    static func nibBeta(manifest: Bool, algorithm: HashAlgorithm, verify: Bool) -> CopyOptions {
         var options = CopyOptions()
         options.copyFolderContents = false   // comme le Finder : « Sauvegarde/Photos/… »
-        options.verifyAfterCopy = true       // toujours : c'est la promesse de Nib
+        options.verifyAfterCopy = verify     // relecture de chaque fichier : activée par défaut, désactivable
         options.detectRenamedFiles = false   // hors périmètre de la beta
         options.applySuggestedNames = true   // noms interdits sur la destination : adaptés et signalés
         options.conflictPolicy = .skip

@@ -36,7 +36,40 @@ struct ChooseView: View {
                 PresetBar()
                 DestinationList()
             }
+
+            VStack(alignment: .leading, spacing: 6) {
+                SectionLabel(title: "Options")
+                VerifyOptionRow()
+            }
         }
+    }
+}
+
+/// Vérification après la copie : activée par défaut, désactivable pour aller plus vite.
+struct VerifyOptionRow: View {
+    @Environment(CopyFlow.self) private var flow
+
+    var body: some View {
+        @Bindable var flow = flow
+        HStack(alignment: .center, spacing: 12) {
+            IconTile(systemName: flow.verifies ? "checkmark.shield" : "shield.slash", highlighted: flow.verifies)
+            VStack(alignment: .leading, spacing: 2) {
+                Text("Vérifier après la copie")
+                    .font(TypeScale.bodyEmphasis)
+                Text(flow.verifies
+                     ? "Chaque fichier est relu sur la destination et comparé à l’original. Plus sûr, mais plus long."
+                     : "Plus rapide, mais rien ne garantit que les fichiers copiés sont identiques aux originaux.")
+                    .font(TypeScale.caption)
+                    .foregroundStyle(flow.verifies ? Theme.secondary : Theme.warning)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            Toggle("Vérifier après la copie", isOn: $flow.verifies)
+                .toggleStyle(.switch)
+                .labelsHidden()
+        }
+        .card(padding: 12)
+        .animation(Theme.quick, value: flow.verifies)
     }
 }
 
@@ -373,6 +406,13 @@ private struct DestinationRow: View {
             .buttonStyle(.plain)
 
             HStack(spacing: 2) {
+                IconButton(systemName: "folder.badge.plus",
+                           help: destination.kind == .folder ? "Choisir un dossier à l’intérieur" : "Choisir un dossier sur ce disque") {
+                    Panels.chooseFolder(in: destination.url) { url in
+                        flow.replace(destination, with: Destination.folder(url))
+                    }
+                }
+                .opacity(isHovering || isSelected ? 1 : 0)
                 IconButton(systemName: isFavorite ? "star.fill" : "star",
                            help: isFavorite ? "Retirer des favoris" : "Ajouter aux favoris") {
                     preferences.toggleFavorite(destination.url)
@@ -465,8 +505,10 @@ enum Panels {
         present(panel) { completion(panel.urls) }
     }
 
-    static func chooseFolder(_ completion: @escaping (URL) -> Void) {
+    /// - Parameter directory: dossier où le panneau s'ouvre (un disque, pour y choisir un dossier).
+    static func chooseFolder(in directory: URL? = nil, _ completion: @escaping (URL) -> Void) {
         let panel = NSOpenPanel()
+        panel.directoryURL = directory
         panel.canChooseFiles = false
         panel.canChooseDirectories = true
         panel.canCreateDirectories = true

@@ -21,7 +21,9 @@ final class Notifier: Sendable {
         let body: String
         switch summary.finalState {
         case .completed:
-            body = String(localized: "Copie terminée et vérifiée : \(Format.files(summary.copiedFiles)) (\(size)).")
+            body = summary.wasVerified
+                ? String(localized: "Copie terminée et vérifiée : \(Format.files(summary.copiedFiles)) (\(size)).")
+                : String(localized: "Copie terminée, sans vérification : \(Format.files(summary.copiedFiles)) (\(size)).")
         case .completedWithErrors:
             body = summary.problemCount == 1
                 ? String(localized: "Copie terminée, 1 fichier non copié.")

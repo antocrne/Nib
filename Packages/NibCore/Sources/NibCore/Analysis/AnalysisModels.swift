@@ -83,7 +83,7 @@ public struct AnalysisProgress: Sendable {
 
 /// Résultat complet de la phase 1 (aucune écriture n'a eu lieu).
 public struct AnalysisResult: Sendable {
-    public let request: AnalysisRequest
+    public internal(set) var request: AnalysisRequest
     public let sourceVolumes: [VolumeInfo]
     public let destinationVolume: VolumeInfo
     public let items: [AnalyzedItem]
@@ -104,4 +104,14 @@ public struct AnalysisResult: Sendable {
     var excludedSample: [String] = []
     /// Fichiers temporaires de Nib trouvés dans la destination, en chemins relatifs.
     var staleTemporaries: [String] = []
+}
+
+extension AnalysisResult {
+    /// La même analyse, avec ou sans vérification après la copie.
+    /// L'option ne change rien au parcours : seuls le plan (durée estimée) et la copie en dépendent.
+    public func settingVerification(_ verify: Bool) -> AnalysisResult {
+        var result = self
+        result.request.options.verifyAfterCopy = verify
+        return result
+    }
 }
